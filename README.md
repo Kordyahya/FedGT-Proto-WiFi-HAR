@@ -3,9 +3,9 @@ Federated few-shot prototypical learning with a graph–temporal encoder for WiF
 recognition (FedAvg, FedProx, FedProto, FedGT-Proto).
 
 
-## Authors
+## Author
 - Yahya Kord Tamandani — University of Sistan and Baluchestan  
-- Hassan Rezaei — University of Sistan and Baluchestan  
+
 Contact: Yahya.kord@gmail.com
 
 ## Methods
